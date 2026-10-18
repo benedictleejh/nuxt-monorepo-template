@@ -1,4 +1,8 @@
-import type { Plugin, TestProjectInlineConfiguration } from 'vitest/config'
+import type {
+  Plugin,
+  TestProjectInlineConfiguration,
+  UserWorkspaceConfig
+} from 'vitest/config'
 
 import { defineVitestProject as defineNuxtTestUtilsVitestProject } from '@nuxt/test-utils/config'
 import defu from 'defu'
@@ -35,7 +39,7 @@ export const defineNuxtVitestProject = (config: TestProjectInlineConfiguration) 
   )
 )
 
-export const defineVitestProject = (config: TestProjectInlineConfiguration) => defineProject(
+export const defineVitestProject = (config: UserWorkspaceConfig) => defineProject(
   defu(
     config,
     {
@@ -45,7 +49,7 @@ export const defineVitestProject = (config: TestProjectInlineConfiguration) => d
       test: {
         environment: 'node'
       }
-    } satisfies TestProjectInlineConfiguration
+    } satisfies UserWorkspaceConfig
   )
 )
 
