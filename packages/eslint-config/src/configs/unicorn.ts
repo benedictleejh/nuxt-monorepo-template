@@ -27,9 +27,20 @@ export const unicorn = () => defineFlatConfigs<EslintFlatConfigItem, EslintConfi
       ],
       'unicorn/no-array-for-each': 'off',
       'unicorn/no-array-reduce': 'off',
+      'unicorn/no-asterisk-prefix-in-documentation-comments': 'off', // Prefer JavaDoc style
       'unicorn/no-empty-file': 'off',
       'unicorn/no-for-each': 'off',
       'unicorn/no-nested-ternary': 'off',
+      'unicorn/no-top-level-side-effects': [
+        'error',
+        {
+          allow: {
+            'nuxt/server': [
+              'defineEventHandler'
+            ]
+          }
+        }
+      ],
       'unicorn/no-useless-undefined': 'off'
     }
   },

@@ -5,12 +5,12 @@ type: module
 devEngines:
   packageManager:
     name: pnpm
-    version: 12.8.1
+    version: 12.14.0
     onFail: download
 
   runtime:
     name: node
-    version: 26.8.2
+    version: 26.12.1
     onFail: warn
 
 scripts:
