@@ -7,228 +7,316 @@
     },
   },
   "plugins": [
+    "@stylistic/stylelint-plugin/dist/index.js",
     "stylelint-scss/src/index.js",
-    "@stylistic/stylelint-plugin/lib/index.js",
   ],
   "rules": {
-    "@stylistic/at-rule-name-case": [
+    "@stylistic/scss/aspect-ratio-notation": [
+      "ratio",
+      {},
+    ],
+    "@stylistic/scss/at-rule-name-case": [
       "lower",
+      {},
     ],
-    "@stylistic/at-rule-name-newline-after": null,
-    "@stylistic/at-rule-name-space-after": [
-      "always-single-line",
-    ],
-    "@stylistic/at-rule-semicolon-newline-after": [
+    "@stylistic/scss/at-rule-name-newline-after": null,
+    "@stylistic/scss/at-rule-name-space-after": [
       "always",
+      {},
     ],
-    "@stylistic/at-rule-semicolon-space-before": null,
-    "@stylistic/block-closing-brace-empty-line-before": [
+    "@stylistic/scss/at-rule-semicolon-newline-after": [
+      "always",
+      {},
+    ],
+    "@stylistic/scss/at-rule-semicolon-space-before": null,
+    "@stylistic/scss/block-closing-brace-empty-line-before": [
       "never",
+      {},
     ],
-    "@stylistic/block-closing-brace-newline-after": [
+    "@stylistic/scss/block-closing-brace-newline-after": [
       "always",
+      {},
     ],
-    "@stylistic/block-closing-brace-newline-before": null,
-    "@stylistic/block-closing-brace-space-after": null,
-    "@stylistic/block-closing-brace-space-before": [
+    "@stylistic/scss/block-closing-brace-newline-before": null,
+    "@stylistic/scss/block-closing-brace-space-after": null,
+    "@stylistic/scss/block-closing-brace-space-before": [
       "always-single-line",
+      {},
     ],
-    "@stylistic/block-opening-brace-newline-after": [
-      "always-multi-line",
+    "@stylistic/scss/block-opening-brace-newline-after": [
+      "always",
+      {},
     ],
-    "@stylistic/block-opening-brace-newline-before": null,
-    "@stylistic/block-opening-brace-space-after": [
+    "@stylistic/scss/block-opening-brace-newline-before": null,
+    "@stylistic/scss/block-opening-brace-space-after": [
       "always-single-line",
+      {},
     ],
-    "@stylistic/block-opening-brace-space-before": null,
-    "@stylistic/color-hex-case": [
+    "@stylistic/scss/block-opening-brace-space-before": null,
+    "@stylistic/scss/color-hex-case": [
       "lower",
+      {},
     ],
-    "@stylistic/declaration-bang-space-after": [
+    "@stylistic/scss/declaration-bang-space-after": [
       "never",
+      {},
     ],
-    "@stylistic/declaration-bang-space-before": [
+    "@stylistic/scss/declaration-bang-space-before": [
       "always",
+      {},
     ],
-    "@stylistic/declaration-block-semicolon-newline-after": [
-      "always-multi-line",
+    "@stylistic/scss/declaration-block-semicolon-newline-after": [
+      "always",
+      {},
     ],
-    "@stylistic/declaration-block-semicolon-newline-before": [
+    "@stylistic/scss/declaration-block-semicolon-newline-before": [
       "never-multi-line",
+      {},
     ],
-    "@stylistic/declaration-block-semicolon-space-after": [
+    "@stylistic/scss/declaration-block-semicolon-space-after": [
       "always-single-line",
+      {},
     ],
-    "@stylistic/declaration-block-semicolon-space-before": [
+    "@stylistic/scss/declaration-block-semicolon-space-before": [
       "never",
+      {},
     ],
-    "@stylistic/declaration-block-trailing-semicolon": null,
-    "@stylistic/declaration-colon-newline-after": [
-      "always-multi-line",
-    ],
-    "@stylistic/declaration-colon-space-after": [
-      "always-single-line",
-    ],
-    "@stylistic/declaration-colon-space-before": [
-      "never",
-    ],
-    "@stylistic/function-comma-newline-after": [
-      "always-multi-line",
-    ],
-    "@stylistic/function-comma-newline-before": [
-      "never-multi-line",
-    ],
-    "@stylistic/function-comma-space-after": [
-      "always-single-line",
-    ],
-    "@stylistic/function-comma-space-before": [
-      "never",
-    ],
-    "@stylistic/function-max-empty-lines": [
+    "@stylistic/scss/declaration-block-single-line-max-declarations": [
       0,
+      {},
     ],
-    "@stylistic/function-parentheses-newline-inside": [
+    "@stylistic/scss/declaration-block-trailing-semicolon": null,
+    "@stylistic/scss/declaration-colon-newline-after": [
       "always-multi-line",
+      {},
     ],
-    "@stylistic/function-parentheses-space-inside": [
-      "never-single-line",
-    ],
-    "@stylistic/function-whitespace-after": [
-      "always",
-    ],
-    "@stylistic/indentation": [
-      2,
-    ],
-    "@stylistic/linebreaks": null,
-    "@stylistic/max-empty-lines": [
-      1,
-    ],
-    "@stylistic/max-line-length": [
-      120,
-    ],
-    "@stylistic/media-feature-colon-space-after": [
-      "always",
-    ],
-    "@stylistic/media-feature-colon-space-before": [
-      "never",
-    ],
-    "@stylistic/media-feature-name-case": [
-      "lower",
-    ],
-    "@stylistic/media-feature-parentheses-space-inside": [
-      "never",
-    ],
-    "@stylistic/media-feature-range-operator-space-after": [
-      "always",
-    ],
-    "@stylistic/media-feature-range-operator-space-before": [
-      "always",
-    ],
-    "@stylistic/media-query-list-comma-newline-after": [
-      "always-multi-line",
-    ],
-    "@stylistic/media-query-list-comma-newline-before": [
-      "never-multi-line",
-    ],
-    "@stylistic/media-query-list-comma-space-after": [
+    "@stylistic/scss/declaration-colon-space-after": [
       "always-single-line",
+      {},
     ],
-    "@stylistic/media-query-list-comma-space-before": [
+    "@stylistic/scss/declaration-colon-space-before": [
       "never",
+      {},
     ],
-    "@stylistic/named-grid-areas-alignment": [
+    "@stylistic/scss/function-comma-newline-after": [
+      "always-multi-line",
+      {},
+    ],
+    "@stylistic/scss/function-comma-newline-before": [
+      "never-multi-line",
+      {},
+    ],
+    "@stylistic/scss/function-comma-space-after": [
+      "always-single-line",
+      {},
+    ],
+    "@stylistic/scss/function-comma-space-before": [
+      "never",
+      {},
+    ],
+    "@stylistic/scss/function-max-empty-lines": [
+      0,
+      {},
+    ],
+    "@stylistic/scss/function-parentheses-newline-inside": [
+      "always-multi-line",
+      {},
+    ],
+    "@stylistic/scss/function-parentheses-space-inside": [
+      "never-single-line",
+      {},
+    ],
+    "@stylistic/scss/function-whitespace-after": [
+      "always",
+      {},
+    ],
+    "@stylistic/scss/indentation": [
+      2,
+      {},
+    ],
+    "@stylistic/scss/linebreaks": null,
+    "@stylistic/scss/max-empty-lines": [
+      2,
+      {},
+    ],
+    "@stylistic/scss/media-feature-colon-space-after": [
+      "always",
+      {},
+    ],
+    "@stylistic/scss/media-feature-colon-space-before": [
+      "never",
+      {},
+    ],
+    "@stylistic/scss/media-feature-name-case": [
+      "lower",
+      {},
+    ],
+    "@stylistic/scss/media-feature-parentheses-space-inside": [
+      "never",
+      {},
+    ],
+    "@stylistic/scss/media-feature-range-operator-space-after": [
+      "always",
+      {},
+    ],
+    "@stylistic/scss/media-feature-range-operator-space-before": [
+      "always",
+      {},
+    ],
+    "@stylistic/scss/media-feature-slash-space-after": [
+      "always",
+      {},
+    ],
+    "@stylistic/scss/media-feature-slash-space-before": [
+      "always",
+      {},
+    ],
+    "@stylistic/scss/media-query-list-comma-newline-after": [
+      "always-multi-line",
+      {},
+    ],
+    "@stylistic/scss/media-query-list-comma-newline-before": [
+      "never-multi-line",
+      {},
+    ],
+    "@stylistic/scss/media-query-list-comma-space-after": [
+      "always-single-line",
+      {},
+    ],
+    "@stylistic/scss/media-query-list-comma-space-before": [
+      "never-single-line",
+      {},
+    ],
+    "@stylistic/scss/named-grid-areas-alignment": [
       true,
       {
         "alignQuotes": true,
       },
     ],
-    "@stylistic/no-empty-first-line": [
+    "@stylistic/scss/no-empty-first-line": [
       true,
+      {},
     ],
-    "@stylistic/no-eol-whitespace": [
+    "@stylistic/scss/no-eol-whitespace": [
       true,
+      {},
     ],
-    "@stylistic/no-extra-semicolons": [
+    "@stylistic/scss/no-extra-semicolons": [
       true,
+      {},
     ],
-    "@stylistic/no-missing-end-of-source-newline": [
+    "@stylistic/scss/no-missing-end-of-source-newline": [
       true,
+      {},
     ],
-    "@stylistic/no-multiple-whitespaces": [
+    "@stylistic/scss/no-multiple-whitespaces": [
       true,
+      {},
     ],
-    "@stylistic/number-leading-zero": [
+    "@stylistic/scss/number-leading-zero": [
       "always",
+      {},
     ],
-    "@stylistic/number-no-trailing-zeros": [
+    "@stylistic/scss/number-no-trailing-zeros": [
       true,
+      {},
     ],
-    "@stylistic/property-case": [
+    "@stylistic/scss/property-case": [
       "lower",
+      {},
     ],
-    "@stylistic/selector-attribute-brackets-space-inside": [
+    "@stylistic/scss/selector-attribute-brackets-space-inside": [
       "never",
+      {},
     ],
-    "@stylistic/selector-attribute-operator-space-after": [
+    "@stylistic/scss/selector-attribute-operator-space-after": [
       "never",
+      {},
     ],
-    "@stylistic/selector-attribute-operator-space-before": [
+    "@stylistic/scss/selector-attribute-operator-space-before": [
       "never",
+      {},
     ],
-    "@stylistic/selector-combinator-space-after": [
+    "@stylistic/scss/selector-combinator-space-after": [
       "always",
+      {},
     ],
-    "@stylistic/selector-combinator-space-before": [
+    "@stylistic/scss/selector-combinator-space-before": [
       "always",
+      {},
     ],
-    "@stylistic/selector-descendant-combinator-no-non-space": [
+    "@stylistic/scss/selector-descendant-combinator-no-non-space": [
       true,
+      {},
     ],
-    "@stylistic/selector-list-comma-newline-after": [
+    "@stylistic/scss/selector-list-comma-newline-after": [
       "always",
+      {},
     ],
-    "@stylistic/selector-list-comma-newline-before": [
+    "@stylistic/scss/selector-list-comma-newline-before": [
       "never-multi-line",
+      {},
     ],
-    "@stylistic/selector-list-comma-space-after": [
+    "@stylistic/scss/selector-list-comma-space-after": [
       "always-single-line",
+      {},
     ],
-    "@stylistic/selector-list-comma-space-before": [
+    "@stylistic/scss/selector-list-comma-space-before": [
       "never",
+      {},
     ],
-    "@stylistic/selector-max-empty-lines": [
+    "@stylistic/scss/selector-max-empty-lines": [
       0,
+      {},
     ],
-    "@stylistic/selector-pseudo-class-case": [
+    "@stylistic/scss/selector-pseudo-class-case": [
       "lower",
+      {},
     ],
-    "@stylistic/selector-pseudo-class-parentheses-space-inside": [
+    "@stylistic/scss/selector-pseudo-class-parentheses-space-inside": [
       "never",
+      {},
     ],
-    "@stylistic/selector-pseudo-element-case": [
+    "@stylistic/scss/selector-pseudo-element-case": [
       "lower",
+      {},
     ],
-    "@stylistic/string-quotes": [
+    "@stylistic/scss/string-quotes": [
       "double",
+      {},
     ],
-    "@stylistic/unicode-bom": null,
-    "@stylistic/unit-case": [
+    "@stylistic/scss/unicode-bom": null,
+    "@stylistic/scss/unit-case": [
       "lower",
+      {},
     ],
-    "@stylistic/value-list-comma-newline-after": [
+    "@stylistic/scss/value-list-comma-newline-after": [
       "always-multi-line",
+      {},
     ],
-    "@stylistic/value-list-comma-newline-before": [
+    "@stylistic/scss/value-list-comma-newline-before": [
       "never-multi-line",
+      {},
     ],
-    "@stylistic/value-list-comma-space-after": [
+    "@stylistic/scss/value-list-comma-space-after": [
       "always-single-line",
+      {},
     ],
-    "@stylistic/value-list-comma-space-before": [
+    "@stylistic/scss/value-list-comma-space-before": [
       "never",
+      {},
     ],
-    "@stylistic/value-list-max-empty-lines": [
+    "@stylistic/scss/value-list-max-empty-lines": [
       0,
+      {},
+    ],
+    "@stylistic/scss/value-slash-space-after": [
+      "always",
+      {},
+    ],
+    "@stylistic/scss/value-slash-space-before": [
+      "always",
+      {},
     ],
     "alpha-value-notation": [
       "percentage",
@@ -243,6 +331,7 @@
       },
     ],
     "annotation-no-unknown": null,
+    "at-charset-rule-no-invalid": null,
     "at-rule-allowed-list": null,
     "at-rule-descriptor-no-unknown": null,
     "at-rule-descriptor-value-no-unknown": null,
@@ -349,9 +438,6 @@
     ],
     "declaration-block-no-shorthand-property-overrides": [
       true,
-    ],
-    "declaration-block-single-line-max-declarations": [
-      1,
     ],
     "declaration-empty-line-before": [
       "always",
@@ -810,7 +896,9 @@
     "selector-no-deprecated": [
       true,
     ],
+    "selector-no-invalid": null,
     "selector-no-qualifying-type": null,
+    "selector-no-unmatchable": null,
     "selector-no-vendor-prefix": [
       true,
     ],
@@ -859,6 +947,7 @@
     "value-keyword-case": [
       "lower",
     ],
+    "value-no-invalid": null,
     "value-no-vendor-prefix": [
       true,
       {

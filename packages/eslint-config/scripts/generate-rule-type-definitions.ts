@@ -6,7 +6,9 @@ import stylisticEslintPlugin from '@stylistic/eslint-plugin'
 import typescriptEslintPlugin from '@typescript-eslint/eslint-plugin'
 import vitestEslintPlugin from '@vitest/eslint-plugin'
 import importEslintPlugin from 'eslint-plugin-import-x'
+import jsdocEslintPlugin from 'eslint-plugin-jsdoc'
 import playwrightEslintPlugin from 'eslint-plugin-playwright'
+import regexpEslintPlugin from 'eslint-plugin-regexp'
 import testingLibraryEslintPlugin from 'eslint-plugin-testing-library'
 import unicornEslintPlugin from 'eslint-plugin-unicorn'
 import vueEslintPlugin from 'eslint-plugin-vue'
@@ -47,6 +49,7 @@ const configNames = config.map(c => c.name).filter(n => n !== undefined)
 const { builtinRules } = await import('eslint/use-at-your-own-risk')
 
 const rawDts = await pluginsToRulesDTS(
+  /* eslint-disable @typescript-eslint/naming-convention */
   {
     '': {
       rules: Object.fromEntries(builtinRules)
@@ -62,8 +65,11 @@ const rawDts = await pluginsToRulesDTS(
     'import': importEslintPlugin,
     'vue-accessibility': vueAccessibilityEslintPlugin,
     'vue-pug': vuePugEslintPlugin,
-    'vue': vueEslintPlugin
+    'vue': vueEslintPlugin,
+    'regexp': regexpEslintPlugin,
+    'jsdoc': jsdocEslintPlugin
   },
+  /* eslint-enable @typescript-eslint/naming-convention */
   {
     includeAugmentation: false,
     includeIgnoreComments: false,

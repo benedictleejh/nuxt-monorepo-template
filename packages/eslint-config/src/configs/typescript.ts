@@ -49,7 +49,7 @@ export const typescript = () => defineFlatConfigs<EslintFlatConfigItem, EslintCo
       'no-dupe-keys': 'off', // Ts(1117)
       'no-func-assign': 'off', // Ts(2539)
       'no-import-assign': 'off', // Ts(2539) & ts(2540)
-      'no-new-symbol': 'off', // Ts(7009)
+      'no-new-native-nonconstructor': 'off', // Ts(7009)
       'no-obj-calls': 'off', // Ts(2349)
       'no-redeclare': 'off', // Ts(2451)
       'no-setter-return': 'off', // Ts(2408)
@@ -160,12 +160,10 @@ export const typescript = () => defineFlatConfigs<EslintFlatConfigItem, EslintCo
       '@typescript-eslint/no-inferrable-types': 'error',
       '@typescript-eslint/no-invalid-this': 'off', // ESLint supports this now
       '@typescript-eslint/no-invalid-void-type': 'error',
-      '@typescript-eslint/no-loop-func': 'off', // ESLint supports this now
       '@typescript-eslint/no-magic-numbers': 'off', // ESLint supports this now
       '@typescript-eslint/no-non-null-asserted-nullish-coalescing': 'error',
       '@typescript-eslint/no-non-null-assertion': 'error',
       '@typescript-eslint/no-redeclare': 'off', // ESLint supports this now
-      '@typescript-eslint/no-restricted-imports': 'off', // ESLint supports this now
       '@typescript-eslint/no-restricted-types': 'off',
       '@typescript-eslint/no-shadow': 'off', // ESLint supports this now
       '@typescript-eslint/no-unnecessary-parameter-property-assignment': 'error',
@@ -230,7 +228,8 @@ export const typescript = () => defineFlatConfigs<EslintFlatConfigItem, EslintCo
     name: 'nuxt-monorepo-template/typescript/config-file-overrides',
     files: [
       '**/*.config.*',
-      '**/.config/**'
+      '**/.config/**',
+      '**/configs/**'
     ],
     rules: {
       '@typescript-eslint/naming-convention': [

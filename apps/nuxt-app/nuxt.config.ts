@@ -29,27 +29,6 @@ export default defineNuxtConfig({
 
   compatibilityDate: '2024-04-03',
 
-  nitro: {
-    typescript: {
-      tsConfig: {
-        compilerOptions: {
-          // Workaround for https://github.com/nuxt/nuxt/issues/32941
-          noUncheckedIndexedAccess: true,
-          noImplicitReturns: true
-        },
-
-        include: [
-          // Add server tests, fixtures, mocks, and test utils to server tsconfig
-          '../tests/server/**/*',
-          '../tests/fixtures/server/**/*',
-          '../tests/mocks/server/**/*',
-          '../tests/utils/server/**/*',
-          '../tests/setup/**/*'
-        ]
-      }
-    }
-  },
-
   typescript: {
     tsConfig: {
       compilerOptions: {
@@ -68,6 +47,23 @@ export default defineNuxtConfig({
         '../tests/fixtures/app/**/*',
         '../tests/mocks/app/**/*',
         '../tests/utils/app/**/*',
+        '../tests/setup/**/*'
+      ]
+    },
+
+    serverTsConfig: {
+      compilerOptions: {
+        // Workaround for https://github.com/nuxt/nuxt/issues/32941
+        noUncheckedIndexedAccess: true,
+        noImplicitReturns: true
+      },
+
+      include: [
+        // Add server tests, fixtures, mocks, and test utils to server tsconfig
+        '../tests/server/**/*',
+        '../tests/fixtures/server/**/*',
+        '../tests/mocks/server/**/*',
+        '../tests/utils/server/**/*',
         '../tests/setup/**/*'
       ]
     },

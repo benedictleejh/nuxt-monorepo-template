@@ -7,6 +7,7 @@ import type {
   ResolvedConfig
 } from './utils'
 
+import { createConfigForNuxt } from '@nuxt/eslint-config'
 import gitignore from 'eslint-config-flat-gitignore'
 import { composer } from 'eslint-flat-config-utils'
 
@@ -73,6 +74,7 @@ export const createNuxtEslintConfig =
       }))
       .overrides(nuxtOverrides())
       .overrideRules({
+        // eslint-disable-next-line @typescript-eslint/naming-convention
         'vue/no-potential-component-option-typo': [
           'error',
           {
@@ -80,3 +82,17 @@ export const createNuxtEslintConfig =
           }
         ]
       })
+
+export const createNuxtModuleEslintConfig = () =>
+  createNuxtEslintConfig(createConfigForNuxt({
+    features: {
+      nuxt: {
+        sortConfigKeys: true
+      }
+    },
+    dirs: {
+      src: [
+        './playground'
+      ]
+    }
+  }))

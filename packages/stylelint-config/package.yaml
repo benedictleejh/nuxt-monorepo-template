@@ -51,7 +51,7 @@ dependencies:
   '@stylelint-types/stylelint-stylistic': catalog:stylelint
   stylelint-config-standard-scss: catalog:stylelint
   stylelint-config-standard-vue: catalog:stylelint
-  '@stylistic/stylelint-config': catalog:stylelint
+  '@stylistic/stylelint-plugin': catalog:stylelint
   postcss-sass: catalog:stylelint
   postcss-html: catalog:stylelint
 

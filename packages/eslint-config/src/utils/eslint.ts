@@ -11,14 +11,17 @@ export const getRulesFromEslintConfig = (configs: Linter.Config[]): Partial<Rule
     .filter(configRules => configRules !== undefined)
     .reduce((rulesConfig, configRules) => ({ ...rulesConfig, ...configRules }), {})
 
+const severityLevel = {
+  warn: 1
+} as const
 export const upgradeWarnConfigRulesToError = (rules: Partial<RulesConfig>) => {
   const fixedRules =
     Object.entries(rules)
       .map(([ruleName, config]) =>
         match(config)
           .returnType<[string, RuleConfig | undefined]>()
-          .with([P.union('warn', 1), ...P.array()], ([_, ...ruleConfig]) => [ruleName, ['error', ...ruleConfig]])
-          .with(P.union('warn', 1), () => [ruleName, 'error'])
+          .with([P.union('warn', severityLevel.warn), ...P.array()], ([_, ...ruleConfig]) => [ruleName, ['error', ...ruleConfig]])
+          .with(P.union('warn', severityLevel.warn), () => [ruleName, 'error'])
           .otherwise(() => [ruleName, config]))
 
   return Object.fromEntries(fixedRules)

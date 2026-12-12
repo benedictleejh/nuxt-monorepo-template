@@ -43,9 +43,6 @@ export const vitest = () => defineFlatConfigs<EslintFlatConfigItem, EslintConfig
       // To allow common setup
       'vitest/no-hooks': 'off',
 
-      // Disable deprecated rules
-      'vitest/no-done-callback': 'off',
-
       // Allow magic numbers for behaviour testing
       'no-magic-numbers': 'off'
     },

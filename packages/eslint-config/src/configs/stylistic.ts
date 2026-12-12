@@ -16,30 +16,7 @@ export const stylistic = (config: ResolvedConfig) => {
       ...baseStylisticConfig,
       rules: {
         ...baseStylisticConfig.rules,
-        '@stylistic/exp-list-style': [
-          'error',
-          {
-            singleLine: {
-              spacing: 'never',
-              maxItems: 2
-            },
-            multiLine: {
-              minItems: 0
-            },
-            overrides: {
-              '{}': { singleLine: { spacing: 'always' } }
-            }
-          }
-        ],
-        '@stylistic/array-bracket-spacing': 'off',
-        '@stylistic/array-bracket-newline': 'off',
-        '@stylistic/array-element-newline': 'off',
-        '@stylistic/function-call-argument-newline': 'off',
-        '@stylistic/function-paren-newline': 'off',
         '@stylistic/jsx-function-call-newline': 'off',
-        '@stylistic/object-curly-newline': 'off',
-        '@stylistic/object-curly-spacing': 'off',
-        '@stylistic/object-property-newline': 'off',
         '@stylistic/curly-newline': [
           'error',
           'always'
@@ -111,6 +88,21 @@ export const stylistic = (config: ResolvedConfig) => {
             allowModuleStart: true,
             allowTypeStart: true,
             afterHashbangComment: true
+          }
+        ],
+        '@stylistic/list-style': [
+          'error',
+          {
+            singleLine: {
+              spacing: 'never',
+              maxItems: 2
+            },
+            multiLine: {
+              minItems: 0
+            },
+            overrides: {
+              '{}': { singleLine: { spacing: 'always' } }
+            }
           }
         ],
         '@stylistic/max-len': [

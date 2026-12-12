@@ -111,10 +111,12 @@ export const javascript = () => defineFlatConfigs<EslintFlatConfigItem, EslintCo
     name: 'nuxt-monorepo-template/javascript/config-files-overrides',
     files: [
       '**/*.config.*',
-      '**/.config/**'
+      '**/.config/**',
+      '**/configs/**'
     ],
     rules: {
-      'no-magic-numbers': 'off'
+      'no-magic-numbers': 'off',
+      'max-lines-per-function': 'off'
     }
   },
   {

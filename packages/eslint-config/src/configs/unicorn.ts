@@ -16,7 +16,6 @@ export const unicorn = () => defineFlatConfigs<EslintFlatConfigItem, EslintConfi
       'unicorn/expiring-todo-comments': 'off',
       'unicorn/prefer-import-meta-properties': 'error',
       'unicorn/prefer-export-from': ['error', { checkUsedVariables: false }],
-      'unicorn/prevent-abbreviations': 'off',
       'unicorn/name-replacements': [
         'error',
         {
@@ -31,17 +30,13 @@ export const unicorn = () => defineFlatConfigs<EslintFlatConfigItem, EslintConfi
       'unicorn/no-empty-file': 'off',
       'unicorn/no-for-each': 'off',
       'unicorn/no-nested-ternary': 'off',
-      'unicorn/no-top-level-side-effects': [
+      'unicorn/no-useless-undefined': 'off',
+      'unicorn/prefer-smaller-scope': [
         'error',
         {
-          allow: {
-            'nuxt/server': [
-              'defineEventHandler'
-            ]
-          }
+          checkTypeAliases: false
         }
-      ],
-      'unicorn/no-useless-undefined': 'off'
+      ]
     }
   },
   {
