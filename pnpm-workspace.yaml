@@ -44,8 +44,8 @@ catalogs:
   # Common catalogs to keep consistent dependency versions across apps and packages
   vue:
     vue: 3.5.47
-    vue-router: 5.6.1
-    vue-tsc: &vue-tools 3.4.0
+    vue-router: 5.7.1
+    vue-tsc: &vue-tools 3.4.1
     '@vue/test-utils': 2.6.0
 
     # To use Pug in Vue templates
@@ -57,12 +57,12 @@ catalogs:
     '@nuxt/eslint': &nuxt-eslint 1.17.0
     '@nuxt/fonts': 1.2.2
     '@nuxt/image': 2.2.1
-    '@nuxt/test-utils': 4.4.0
+    '@nuxt/test-utils': 4.5.0
     '@nuxtjs/stylelint-module': 5.2.1
     '@benedictleejh/nuxt-sanitise-html': 1.1.6
 
   eslint:
-    eslint: 10.16.0
+    eslint: 10.17.0
     '@eslint/core': 1.2.1
     globals: 17.15.0
     eslint-typegen: 2.3.2
@@ -70,20 +70,20 @@ catalogs:
     '@eslint/js': 10.0.1
     '@nuxt/eslint-plugin': *nuxt-eslint
     '@nuxt/eslint-config': *nuxt-eslint
-    '@stylistic/eslint-plugin': 6.0.1
+    '@stylistic/eslint-plugin': 6.1.0
     eslint-config-flat-gitignore: 2.4.0
     eslint-plugin-unicorn: 80.0.0
     '@vitest/eslint-plugin': 1.6.28 # ESLint rules for Vitest
     eslint-plugin-playwright: 2.12.2 # ESLint rules for Playwright
     eslint-plugin-testing-library: 7.16.3 # ESLint rules for Testing Library
-    eslint-plugin-vue-pug: 1.0.0-alpha.5 # ESLint rules for Pug
+    eslint-plugin-vue-pug: 1.0.0-alpha.6 # ESLint rules for Pug
     eslint-plugin-regexp: 3.3.3
-    eslint-plugin-jsdoc: 65.7.2
+    eslint-plugin-jsdoc: 65.8.0
 
-    eslint-plugin-import-x: 4.19.0
+    eslint-plugin-import-x: 4.20.1
     eslint-import-resolver-typescript: 4.4.6
 
-    '@typescript-eslint/eslint-plugin': &typescript-eslint 8.74.0
+    '@typescript-eslint/eslint-plugin': &typescript-eslint 8.75.0
     '@typescript-eslint/parser': *typescript-eslint
 
     eslint-plugin-vue: 10.13.0
@@ -110,11 +110,11 @@ catalogs:
 
   testing:
     '@testing-library/vue': 8.1.0
-    jsdom: 31.0.1
+    jsdom: 31.2.0
     vitest: &vitest 5.1.2
     '@vitest/coverage-v8': *vitest
 
-    '@playwright/test': 1.65.2
+    '@playwright/test': 1.66.0
     std-env: 4.3.0
     monocart-reporter: 2.15.1
 
@@ -130,22 +130,22 @@ catalogs:
     # Enable use of TypeScript config files in various tools
     jiti: 2.7.0
 
-    '@types/node': 26.6.11 # Allow typechecking of node code as well
+    '@types/node': 26.6.12 # Allow typechecking of node code as well
 
     ts-pattern: 5.9.2 # For pattern matching
 
     defu: 6.1.7
 
   styling:
-    sass-embedded: 1.108.2
+    sass-embedded: 1.109.0
 
   commit-checks:
     # For code quality checks on pre-commit
     husky: 9.1.7
-    lint-staged: 17.6.3
+    lint-staged: 17.7.0
 
   package-tools:
-    tsdown: 0.23.8
+    tsdown: 0.23.10
 
   scripts:
     '@pnpm/workspace.projects-reader': 1101.1.9
